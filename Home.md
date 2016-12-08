@@ -1,1 +1,1 @@
-![Skiss]( https://drive.google.com/file/d/0B7cz7J5qyC1mSzh5UWl5d2ZCVkE/view?usp=sharing)
+![Skiss](https://github.com/itggot-joel-jonsson/Projekt-Hype/blob/master/projekt-hype/misc/skiss.jpg?raw=true)
